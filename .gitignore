@@ -1,0 +1,29 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+build/
+.idea/
+.vscode/
+*.iml
+
+# Generated files
+android/.gradle/
+android/.idea/
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Firebase files (do NOT commit secrets)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# Local env
+.env
+.env.local
+
+# macOS/Windows/Linux build
+**/build/

@@ -1,0 +1,26 @@
+name: flutter_persistence_cloud
+description: Exemplo integrando SharedPreferences, SecureStorage, SQLite, Firestore e Supabase
+publish_to: none
+
+environment:
+  sdk: '>=2.18.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  shared_preferences: ^2.0.15
+  flutter_secure_storage: ^9.0.0
+  sqflite: ^2.2.8
+  path_provider: ^2.0.14
+  firebase_core: ^2.10.0
+  cloud_firestore: ^4.8.0
+  supabase_flutter: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
